@@ -8,7 +8,7 @@ st.write("Elaborado por:Hernán Flores Uzuriaga")
 st.image("python.png",width=300)
 
 modulo = st.sidebar.selectbox("Seleccione un modulo", ["Listas","Arreglos", "Funciones","POO"])
-if modulo == "Listas"
+if modulo == "Listas":
 
   inicio_lista = st.number_input("ingrese Valor Inicial del rango de su lista",value=0)
   fin_lista = st.number_input("ingrese el Valor final del rango de su lista",value=10)
